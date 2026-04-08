@@ -1,0 +1,47 @@
+/* 1. Груповий селектор - колір тексту для h1, h2, span */
+h1, h2, span {
+    color: red;
+}
+
+/* 2. Контекстний селектор - вага шрифту для Paragraph1 (p всередині div) */
+div p {
+    font-weight: 600;
+}
+
+/* 3. Селектор прямого нащадка - стиль для Span2 (span прямий нащадок li) */
+ul li>span {
+    font-weight: 600;
+}
+
+/* 4. Селектор правого сусідства - Li2, Li3, Li4 (кожен li після li) */
+ol li + li {
+    list-style: none;
+}
+
+/* 4. Селектор правого сусідства - Заголовок4 (h4 після h3) */
+h3 ~ h4 {
+    color: aqua;
+}
+
+/* 5. Стиль для всіх блоків з класом block */
+.block {
+    width: 150px;
+    height: 100px;
+    background-color: cyan;
+    margin-bottom: 5px;
+}
+
+/* 5.1. Селектор по id - Блок1: колір lime */
+#block1 {
+    background-color: lime;
+}
+
+/* 5.1. Селектор по id - Блок2: border-radius */
+#block2 {
+    border-radius: 50px;
+}
+
+/* 5.2. Клас block_border для Блоків 3 та 4 */
+.block_border {
+    border: 4px solid blue;
+}
